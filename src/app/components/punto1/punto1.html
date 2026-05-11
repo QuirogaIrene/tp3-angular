@@ -1,0 +1,29 @@
+<div id="carouselExample" class="carousel slide shadow-lg bg-dark">
+  <div class="carousel-inner" style="height: 500px;">
+    
+    <div class="carousel-item active h-100">
+        <div class="h-100 slide-in-animation">
+          
+          <img [src]="eventos[indice].img" 
+               class="d-block w-100 h-100 object-fit-cover" 
+               [alt]="eventos[indice].nombre">
+
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-4 p-4 mb-4">
+            <h2 class="display-5 fw-bold">{{ eventos[indice].nombre }}</h2>
+            <p class="lead">{{ eventos[indice].descripcion }}</p>
+          </div>
+
+        </div>
+
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" (click)="retroceder()">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" (click)="avanzar()">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
